@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="#FAF8EF">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/app_name" android:textSize="30sp" android:textStyle="bold" android:textColor="#776E65"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="17sp" android:textColor="#776E65"/>
+    <TextView android:id="@+id/best" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#776E65"/>
+    <RadioGroup android:id="@+id/sizes" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:checkedButton="@id/size4">
+        <RadioButton android:id="@+id/size3" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/size3"/>
+        <RadioButton android:id="@+id/size4" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/size4"/>
+        <RadioButton android:id="@+id/size5" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/size5"/>
+    </RadioGroup>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/help" android:textColor="#776E65" android:textSize="14sp"/>
+    <com.example.fifteenpuzzle.GameView android:id="@+id/gameView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:contentDescription="@string/board_description"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center">
+        <Button android:id="@+id/btnUndo" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/undo"/>
+        <Button android:id="@+id/btnReset" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:text="@string/reset"/>
+    </LinearLayout>
+    <Button android:id="@+id/btnStats" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/statistics"/>
+</LinearLayout>

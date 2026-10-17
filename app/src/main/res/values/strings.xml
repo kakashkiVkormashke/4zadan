@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Пятнашки</string>
+    <string name="reset">Перемешать</string>
+    <string name="undo">Отменить</string>
+    <string name="statistics">Статистика</string>
+    <string name="close">Закрыть</string>
+    <string name="help">Нажимайте на плитку рядом с пустой клеткой. Соберите числа по порядку.</string>
+    <string name="size3">3×3</string><string name="size4">4×4</string><string name="size5">5×5</string>
+    <string name="board_description">Поле пятнашек. Нажимайте на соседние с пустой клеткой плитки.</string>
+    <string name="status">Ходы: %1$d    Время: %2$s</string>
+    <string name="best">Рекорд %1$d×%1$d: %2$s</string>
+    <string name="stats_format">Начато игр: %1$d\nПобед: %2$d\nСреднее число ходов в выигранных играх: %3$.1f</string>
+</resources>
